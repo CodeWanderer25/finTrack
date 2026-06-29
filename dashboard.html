@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <main>
+      <div class="box">
+        <div class="sidebar">
+          <div class="logo">
+            <div class="logo-icon">
+              <i class="ri-stack-fill"></i>
+            </div>
+
+            <div class="logo-text">
+              <h2>FinTrack Pro</h2>
+              <p>Enterprise Finance</p>
+            </div>
+          </div>
+
+          <div class="menu">
+            <a href="#" class="active">
+              <i class="ri-dashboard-fill"></i>
+              Dashboard
+            </a>
+
+            <a href="setting.html">
+              <i class="ri-settings-3-fill"></i>
+              Settings
+            </a>
+          </div>
+
+          <div class="bottom">
+            <button id="task">
+              <i class="ri-add-line"></i>
+
+              Add Transaction
+            </button>
+          </div>
+        </div>
+
+        <div class="right-div">
+          <nav class="navbar">
+            <div class="nav-left"></div>
+
+            <div class="nav-right">
+              <span class="username">x</span>
+
+              <button class="logout-btn">
+                <i class="ri-logout-box-r-line"></i>
+                Logout
+              </button>
+            </div>
+          </nav>
+
+          <div class="right-mid-text">
+            <h1>Financial Overview</h1>
+            <p>Real-time tracking application</p>
+
+            <div class="dash-grid">
+              <div class="bal">
+                <i class="ri-bank-line"></i>
+                <p>Current Balance</p>
+                <h2 id="balance">$0.00</h2>
+              </div>
+              <div class="inc">
+                <i class="ri-line-chart-line"></i>
+                <p>Total Income</p>
+                <h2 id="income">$0.00</h2>
+              </div>
+              <div class="exp">
+                <i class="ri-arrow-down-line"></i>
+                <p>Total Expense</p>
+                <h2 id="expense">$0.00</h2>
+              </div>
+              <div class="trans">
+                <i class="ri-wallet-3-line"></i>
+                <p>Total Transactions</p>
+                <h2 id="transactions">0</h2>
+              </div>
+              <div class="cash">
+                <h2>Cash Flow Analysis</h2>
+
+                <canvas id="cashChart"></canvas>
+              </div>
+              <div class="pref">
+                <aside class="preferences">
+                  <h2>Preferences</h2>
+
+                  <div class="setting">
+                    <span>Dark Mode</span>
+
+                    <label class="switch">
+                      <input type="checkbox" id="darkToggle" />
+                      <span class="slider"></span>
+                    </label>
+                  </div>
+
+                  <button class="reset">Reset All Data</button>
+                </aside>
+              </div>
+
+              <div class="transAll"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="trans-add">
+        <div class="modal">
+          <div class="modal-header">
+            <h2>Add Transaction</h2>
+
+            <i class="ri-close-line"></i>
+          </div>
+
+          <form id="save-form">
+            <div class="input-group">
+              <label>Type</label>
+
+              <select>
+                <option>Expense</option>
+                <option>Income</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label>Description</label>
+
+              <input type="text" placeholder="e.g. Amazon, Salary, Coffee" />
+            </div>
+
+            <div class="row">
+              <div class="input-group">
+                <label>Amount</label>
+
+                <input type="number" />
+              </div>
+
+              <div class="input-group">
+                <label>Date</label>
+
+                <input type="date" />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label>Category</label>
+
+              <select>
+                <option>Select a category</option>
+
+                <option>Food</option>
+                <option>Shopping</option>
+                <option>Salary</option>
+                <option>Travel</option>
+                <option>Bills</option>
+              </select>
+            </div>
+
+            <button id="save-trans">Save Transaction</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

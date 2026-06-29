@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="setting.css" />
+  </head>
+  <body>
+    <div class="settings-page">
+      <button class="btnn">
+        <a href="dashboard.html">back</a>
+      </button>
+
+      <h1>Settings</h1>
+
+      <p class="subtitle">Manage your account profile and app formatting.</p>
+
+      <div class="settings-card">
+        <h2>Profile Details</h2>
+
+        <form id="profileForm">
+          <div class="form-grid">
+            <div class="input-box">
+              <label>Full Name</label>
+
+              <input type="text" placeholder="Enter your name" id="fullName" />
+            </div>
+
+            <div class="input-box">
+              <label>Primary Currency</label>
+
+              <select id="currency">
+                <option>USD ($)</option>
+                <option>INR (₹)</option>
+                <option>EUR (€)</option>
+                <option>GBP (£)</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="submit">Save Changes</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
